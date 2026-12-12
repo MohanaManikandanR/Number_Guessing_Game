@@ -1,0 +1,36 @@
+Illustrative session (random target assumed to be 25, no previous history):
+
+1. Play game
+2. View performance
+3. Exit
+Choice: 1
+
+1. Easy (1-50, 8 attempts)
+2. Medium (1-100, 7 attempts)
+3. Hard (1-200, 6 attempts)
+Difficulty: 1
+Attempt 1/8: 20
+Too low!
+Attempt 2/8: 30
+Too high!
+Attempt 3/8: 25
+Correct! You won.
+
+1. Play game
+2. View performance
+3. Exit
+Choice: 2
+
+--- Performance Analysis ---
+Total games: 1
+Wins: 1
+Losses: 0
+Success rate: 100.00%
+Average attempts (all games): 3.00
+Best winning attempt count: 3
+
+1. Play game
+2. View performance
+3. Exit
+Choice: 3
+Goodbye!
